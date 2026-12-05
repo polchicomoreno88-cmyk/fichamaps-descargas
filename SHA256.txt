@@ -1,3 +1,4 @@
 3cfa062af8680d68f793e45a2512593cb81efe160fe168b9b1438654f52aa10c  fichamaps-trabajador-1.1-piloto.apk
 37009953d297cec21bbc678bb23bd8ec14a28b03c1c861b7ac0f12108d6f9865  fichamaps-trabajador-1.2-piloto.apk
 d0cf12bc4d2104c8459d89cc98da21489dca2872ea211409f0810328ed458730  fichamaps-trabajador-1.3-piloto.apk
+425d5787b4b783544aaa273d8a37150a0980704eaef4c5e293488d365b0949e1  fichamaps-trabajador-1.4-piloto.apk
