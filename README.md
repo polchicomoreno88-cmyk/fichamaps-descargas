@@ -2,18 +2,18 @@
 
 [Descargar FICHAMAPS para Android](https://astra-fichajes-piloto.web.app/instalar.html)
 
-- Versión actual: **1.2-piloto (4)**.
-- Archivo: `fichamaps-trabajador-1.2-piloto.apk`.
+- Versión actual: **1.3-piloto (5)**.
+- Archivo: `fichamaps-trabajador-1.3-piloto.apk`.
 - Paquete Android: `es.astra.piloto`.
-- Tamaño: 287293 bytes.
-- SHA-256: `37009953d297cec21bbc678bb23bd8ec14a28b03c1c861b7ac0f12108d6f9865`.
+- Tamaño: 307773 bytes.
+- SHA-256: `d0cf12bc4d2104c8459d89cc98da21489dca2872ea211409f0810328ed458730`.
 
-Actualiza sobre la instalación anterior, sin desinstalar ni borrar datos. Android pide confirmar la instalación. El acceso a la app requiere una cuenta autorizada por el encargado.
+Actualiza sobre la instalación anterior, sin desinstalar ni borrar datos. El acceso a los fichajes requiere la cuenta del trabajador.
 
-Esta versión incorpora preparación de permisos, selección semiautomática o automática según la regla empresarial, diagnóstico del móvil y prueba de aviso sin fichaje. En Mi jornada, pulsa «Activar permisos del móvil», revisa «Puntualidad de avisos» y pulsa «Probar un aviso». Para entrada automática con pantalla apagada, configura también esa opción. Revisa el lugar y horario asignados.
+Esta versión incorpora el actualizador de Android. FICHAMAPS consulta si existe una versión nueva al abrirla y permite pulsar «Actualizar FICHAMAPS». La descarga se inicia sólo al pulsar; se comprueban archivo, tamaño, firma y versión antes de abrir el instalador del sistema. Android solicita confirmar la instalación y puede pedir una primera autorización para instalar desde FICHAMAPS. Se puede aplazar o cancelar sin crear fichajes.
 
-La ubicación se comprueba puntualmente dentro de los márgenes de fichaje. La salida requiere confirmar que ha terminado la jornada; alejarse de una obra no la cierra.
+Las versiones 1.1 y 1.2 abren la descarga del APK en el navegador; hace falta abrir ese archivo para completar esta primera actualización. Después de instalar 1.3, el actualizador integrado queda disponible para versiones posteriores. Si la app ya está al día, no ofrece instalar de nuevo.
 
-Es una versión piloto. Las pruebas locales y la firma del APK están verificadas; la instalación y las notificaciones, ubicación y segundo plano deben comprobarse en el teléfono real.
+Se conservan los permisos y modos de fichaje de 1.2: ubicación puntual dentro de márgenes y salida siempre confirmada. Alejarse de una obra no cierra la jornada.
 
-La versión 1.1-piloto (3) se conserva como archivo anterior.
+Es un piloto. La compilación, firma y pruebas locales están verificadas; el instalador, permisos y comportamiento real en el OPPO siguen pendientes de prueba física. Las versiones anteriores se conservan.
